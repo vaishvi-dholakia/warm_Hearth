@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warm-Hearth | Elderly Care Assistance System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏠 Warm-Hearth</h1>
+    <p class="tagline">Because every heartbeat deserves warmth..!</p>
+    <nav>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('login')">Login</a>
+      <a href="#" onclick="showSection('dashboard')">Dashboard</a>
+      <a href="#" onclick="showSection('emergency')">Emergency</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home">
+      <h2>Welcome to <span class="highlight">Warm-Hearth</span></h2>
+      <p>
+        A compassionate platform connecting <b>doctors</b>, <b>caregivers</b>, and <b>families</b> —
+        ensuring every elderly person receives care, safety, and love 24×7.
+      </p>
+      <button onclick="showSection('login')">Get Started</button>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>💊 Medication Reminder</h3>
+          <p>Never miss a dose again! Get timely alerts and medicine logs.</p>
+        </div>
+        <div class="feature-card">
+          <h3>📅 Appointments</h3>
+          <p>Organize doctor visits and caregiver schedules easily.</p>
+        </div>
+        <div class="feature-card">
+          <h3>🚨 Emergency Alerts</h3>
+          <p>Instant SOS notifications to family and doctors in emergencies.</p>
+        </div>
+        <div class="feature-card">
+          <h3>📈 Health Reports</h3>
+          <p>Track vitals and generate smart health analytics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login">
+      <h2>Login Simulation</h2>
+      <p>Select User Type:</p>
+      <select id="userType">
+        <option value="elderly">Elderly</option>
+        <option value="caregiver">Caregiver</option>
+        <option value="doctor">Doctor</option>
+        <option value="family">Family</option>
+      </select><br>
+      <input type="text" placeholder="Username"><br>
+      <input type="password" placeholder="Password"><br>
+      <button onclick="login()">Login</button>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+      <h2>📋 Dashboard</h2>
+      <div id="dashboardContent"></div>
+    </section>
+
+    <!-- EMERGENCY -->
+    <section id="emergency">
+      <h2>🚨 Emergency Alert!</h2>
+      <p>Patient <b>John Doe</b> has triggered a fall alert.</p>
+      <p>Caregiver and Family have been notified immediately.</p>
+      <button onclick="alertResolved()">Mark as Resolved</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Warm-Hearth | Because every heartbeat deserves warmth 💖</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
